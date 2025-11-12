@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Formulario de HTML5</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="card container mt-5">
+    <div class="card-header fs-5">
+      <strong>Formulario de pago</strong>
+    </div>
+    <div class="alert alert-danger" role="alert">
+      Completa los aspectos
+    </div>
+    <div class="card-body">
+    <form class="row">
+   
+      <div class="col-lg-6 col-md-12">
+        <div class=" mb-3">
+          <label for="cardNumber" class="form-label">card #</label>
+          <input type="number" class="form-control" id="cardNumber" placeholder="XXXX-XXXX-XXXX-XXXX" required>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <div class=" mb-3">
+          <label for="cvcNumber" class="form-label">cvc #</label>
+          <input type="number" class="form-control" id="cvcNumber" placeholder="0000" required>
+        </div>
+      </div>
+     
+      
+     
+      <div class="col-lg-3 col-md-6">
+   <div class=" mb-3">
+  <label for="Amount" class="form-label">Amount</label>
+    <div class="input-group">
+  <span class="input-group-text" id="basic-addon1">$</span>
+  <input type="text" class="form-control"  aria-label="Amount" aria-describedby="basic-addon1" id="Amount" required>
+</div>
+</div>
+    </div>
+   
+    <div class="row">
+      <div class="col-lg-6 col-md-12">
+        <div class=" mb-3">
+          <label for="FirstName" class="form-label">First Name</label>
+          <input type="text" class="form-control" id="FirstName">
+         
+        </div>
+      </div>
+     
+      <div class="col-lg-6 col-md-12">
+      <div class=" mb-3">
+  <label for="LastName" class="form-label">Last Name</label>
+  <input type="text" class="form-control" id="LastName">
+
+
+        </div>
+      </div>
+   
+   
+<div class="row">
+ 
+  <div class="col-lg-6">
+
+
+     <div class="mb-2">Aceptamos:</div>
+
+
+     <div class="bg-secondary p-2 rounded col-lg-6">
+    <div class="form-check form-check-inline">
+      <input class="form-check-input" type="radio" name="Pago" id="">
+      <label class="form-check-label" for="radioDefault1">
+       <i class="fa-brands fa-cc-visa"></i>
+      </label>
+   
+    </div>
+ 
+
+
+        <div class="form-check form-check-inline">
+      <input class="form-check-input" type="radio" name="Pago" id="">
+      <label class="form-check-label" for="">
+    <i class="fa-brands fa-cc-mastercard"></i>
+      </label>
+     
+    </div>
+
+
+        <div class="form-check form-check-inline">
+      <input class="form-check-input" type="radio" name="Pago" id="">
+      <label class="form-check-label" for="">
+       <i class="fa-brands fa-cc-paypal"></i>
+      </label>
+     
+    </div>
+
+
+        <div class="form-check form-check-inline">
+      <input class="form-check-input" type="radio" name="Pago" id="">
+      <label class="form-check-label" for="">
+    <i class="fa-solid fa-money-bill-transfer"></i>
+      </label>
+
+
+     </div>
+         </div>
+        </div>
+
+
+ 
+   
+       <div class="mb-3 col-lg-6">
+     <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+     <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+   </div>
+    </div>
+      </div>
+<div class="d-flex justify-content-end">
+   
+    <button class="btn btn-secondary" type="">Cancelar</button>
+ 
+    <div class="ms-2">
+    <button class="btn btn-primary" type="submit">Enviar</button>
+    </div>
+   
+   
+  </div>
+</form>
+  </div>
+  </div>
+  </div>
+</div>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
